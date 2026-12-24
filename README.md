@@ -12,7 +12,7 @@
 - Pursuing **B.Tech**
 - Department of **Computer Science and Technology**<br>
 - Currently in my 3rd year<br>
-- Batch **2024-2028**
+- Batch **2024-2028
 
 ---
 
